@@ -1,0 +1,15 @@
+{
+  "name": "FakeCatBadge",
+  "description": "Hiển thị huy hiệu Mắt Mèo (Moderator Programs Alumni) chuẩn nguồn Discord",
+  "authors": [
+    {
+      "name": "Nguyễn Ngọc Hảo",
+      "id": "1113130615630471290"
+    }
+  ],
+  "main": "index.js",
+  "hash": "none",
+  "vendetta": {
+    "icon": "ic_badge_staff"
+  }
+}
