@@ -1,0 +1,15 @@
+{
+  "name": "ProfileManager",
+  "description": "Đổi và xóa nhanh Avatar, Banner, Bio, Tên bằng lệnh hoặc reply tin nhắn",
+  "authors": [
+    {
+      "name": "Nguyễn Ngọc Hảo",
+      "id": "1113130615630471290"
+    }
+  ],
+  "main": "index.js",
+  "hash": "none",
+  "vendetta": {
+    "icon": "ic_person_24px"
+  }
+}
