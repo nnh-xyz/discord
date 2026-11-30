@@ -1,6 +1,6 @@
 {
   "name": "AutoSpam",
-  "description": "Gửi tin nhắn lặp lại theo số lượng và delay tùy chỉnh",
+  "description": "Cài đặt từng bước tại kênh hiện tại, hỗ trợ here / edit / status / stop",
   "authors": [
     {
       "name": "Nguyễn Ngọc Hảo",
