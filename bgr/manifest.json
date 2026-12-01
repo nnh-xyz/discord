@@ -1,1 +1,16 @@
+{
+  "name": "ChatBackground",
+  "description": "Đổi ảnh nền khung chat bằng lệnh /set (đính kèm hoặc reply ảnh), /on, /off",
+  "authors": [
+    {
+      "name": "Nguyễn Ngọc Hảo",
+      "id": "1113130615630471290"
+    }
+  ],
+  "main": "index.js",
+  "hash": "none",
+  "vendetta": {
+    "icon": "ic_image"
+  }
+}
 
